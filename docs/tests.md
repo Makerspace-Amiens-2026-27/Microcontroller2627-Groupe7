@@ -111,4 +111,3 @@ Cette page regroupe les protocoles de validation matérielle et logicielle du pr
 > - **Jalon 1 (Snake solo) :** validation des exigences `C1` à `C7` (grille, non-demi-tour, croissance, collisions, FSM, rafraîchissement partiel).
 > - **Jalons 2 à 4 (Multijoueur & robustesse) :** mesure de latence WebSocket, validation de l'arbitrage serveur (`N5`), tests de déconnexion/reconnexion du smartphone (`N6`) et export éventuel de courbes CSV :
 >
-> `{% raw %}{% include graphique.html csv="assets/data/mesures.csv" titre="Titre du graphique" y="Grandeur mesurée" %}{% endraw %}`
