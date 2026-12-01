@@ -84,7 +84,7 @@ Cette page regroupe les protocoles de validation matérielle et logicielle du pr
 
 **Résultat :** Validé ✅. L'écran s'allume immédiatement et affiche le titre « PONG », une balle bleue immobile ainsi qu'une barre blanche immobile.
 
-![Test de l'écran TFT SPI affichant PONG](assets/images/test-ecran-pong.jpg)
+![Test de l'écran TFT SPI affichant PONG](assets/images/test-ecran-pong.jpeg)
 
 ---
 
@@ -99,7 +99,7 @@ Cette page regroupe les protocoles de validation matérielle et logicielle du pr
 * **Écran SPI :** l'affichage « PONG » (balle bleue et barre immobile) reste parfaitement fixe, sans artefact ni scintillement lors des sollicitations des autres entrées.
 * **Joystick et port série :** les coordonnées calibrées continuent d'être transmises en parallèle dans le moniteur série sans blocage.
 
-![Montage complet des 4 modules sur breadboard](assets/images/breadboard-4-modules.jpg)
+![Montage complet des 4 modules sur breadboard](assets/images/breadboard-4-modules.jpeg)
 
 ---
 
