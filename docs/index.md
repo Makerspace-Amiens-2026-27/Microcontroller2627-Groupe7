@@ -5,24 +5,14 @@ title: Accueil
 permalink: /
 ---
 
-{: .a_supprimer }
-> Ce site est le **template de documentation** de votre projet. Tout ce qui est
-> marqué « À modifier » est un exemple à remplacer par votre contenu, tout ce qui
-> est marqué « À supprimer » est une consigne à retirer avant le rendu final.
->
-> Le découpage des pages est un **point de départ** : ajoutez, renommez, divisez
-> les pages selon les besoins de votre projet.
->
-> Les guides pour prendre en main ce template sont sur le
-> [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
+# WormBoy *(nom provisoire)*
 
-# Nom du projet
+**WormBoy** est une mini-console portable façon *Game Boy* conçue dans le cadre de l'atelier Microcontrôleurs en 2e année pré-ingénieur à UniLaSalle Amiens par Nathan BARONICK, Pio AWAIDA et Timothé LEJOSNE.
 
-{: .a_modifier }
-> Remplacez le titre ci-dessus et le texte ci-dessous par une présentation de votre projet.
+**L'objectif :** moderniser le jeu rétro sur console de poche en proposant un duel compétitif rapide, pensé pour une pause d'une dizaine de minutes, sans câble, sans connexion Internet et sans application à installer.
 
-Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
-À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
+*   **Joueur 1 (console) :** pilote le serpent sur la console portable (carte XIAO ESP32-S3, écran TFT, joystick et boutons) pour manger la nourriture, faire grimper son score et survivre.
+*   **Joueur 2 (smartphone) :** rejoint la partie directement depuis son navigateur sur le réseau Wi-Fi local créé par la console, et place des obstacles sur la grille pour construire un parcours et piéger le serpent.
 
 [Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Notre projet sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }

@@ -29,7 +29,7 @@ Une fois le socle de base validé, l'ajout optionnel de **modifieurs** (travers�
 
 ## Cahier des charges
 
-Les fonctions principales (**FP**) expriment le service rendu aux joueurs ; les fonctions contraintes (**FC**) traduisent les exigences imposées par l'atelier (`C1` à `C8` et `N1` à `N7`) et par notre matériel. La flexibilité va de **F0** (impératif) à **F3** (optionnel / évolutif).
+Les fonctions principales (**FP**) expriment le service rendu aux joueurs ; les fonctions contraintes (**FC**) traduisent les exigences imposées et par notre matériel. La flexibilité va de **F0** (impératif) à **F3** (optionnel / évolutif).
 
 | Fonction | Critère | Niveau attendu | Flexibilité |
 |---|---|---|---|
