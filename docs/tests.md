@@ -64,7 +64,7 @@ Cette page regroupe les protocoles de validation matérielle et logicielle du pr
 
 **Paramètres retenus :**
 * Centre au repos : $$x_0 = 2048$$
-* Zone morte : $$\Delta = 300$$ (toute mesure vérifiant $$|x_{\text{brut}} - 2048| \le 300$$ renvoie $$0$$)
+* Zone morte : $$\Delta = 300$$ (toute mesure vérifiant $$\lvert x_{\text{brut}} - 2048 \rvert \le 300$$ renvoie $$0$$)
 
 **Résultat :** Validé ✅. Au repos, la sortie reste parfaitement stable à `0` malgré les légères fluctuations analogiques ; aux extrémités, la fonction de normalisation atteint proprement `-1` et `1`.
 
@@ -111,4 +111,4 @@ Cette page regroupe les protocoles de validation matérielle et logicielle du pr
 > - **Jalon 1 (Snake solo) :** validation des exigences `C1` à `C7` (grille, non-demi-tour, croissance, collisions, FSM, rafraîchissement partiel).
 > - **Jalons 2 à 4 (Multijoueur & robustesse) :** mesure de latence WebSocket, validation de l'arbitrage serveur (`N5`), tests de déconnexion/reconnexion du smartphone (`N6`) et export éventuel de courbes CSV :
 >
-> `{% include graphique.html csv="assets/data/mesures.csv" titre="Titre du graphique" y="Grandeur mesurée" %}`
+> `{% raw %}{% include graphique.html csv="assets/data/mesures.csv" titre="Titre du graphique" y="Grandeur mesurée" %}{% endraw %}`
