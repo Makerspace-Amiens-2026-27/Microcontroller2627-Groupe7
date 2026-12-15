@@ -27,10 +27,10 @@ constexpr int      PADDLE_HEIGHT    = 6;
 constexpr int      PADDLE_MARGIN    = 10;    // distance au bas de l'écran
 constexpr float    PADDLE_MAX_SPEED = 5.0f;  // pixels par image
 
-constexpr int      BALL_SIZE        = 6;
-constexpr float    BALL_SPEED       = 3.0f;  // pixels par image
-constexpr uint32_t SERVE_DELAY_MS   = 1000;  // pause avant chaque service
-constexpr int      START_LIVES      = 3;
+constexpr int BALL_SIZE = 6;
+constexpr float BALL_SPEED = 3.0f;  // pixels par image
+constexpr uint32_t SERVE_DELAY_MS = 1000;  // pause avant chaque service
+constexpr int START_LIVES = 3;
 
 static_assert(BALL_SPEED < BALL_SIZE + PADDLE_HEIGHT,
               "BALL_SPEED trop grand : la balle pourrait traverser la raquette");s
